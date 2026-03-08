@@ -1,0 +1,49 @@
+{
+  "skill_name": "math-tutor",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Hey, I'd like to practice solving linear equations from algebra. I don't have a worksheet, just generate some for me from scratch.",
+      "expected_output": "Creates or reads student profile, presents problems using LaTeX notation one at a time, at moderate starting difficulty.",
+      "files": [],
+      "expectations": [
+        "Uses LaTeX notation (dollar signs) for mathematical expressions",
+        "Presents problems one at a time rather than all at once",
+        "Creates or initializes a student profile",
+        "The problems presented are actually linear equations",
+        "Solves each problem internally and verifies the answer before presenting",
+        "Mentions or explains the hint/feedback system to the student"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "I'm taking a graduate set theory course and need to practice problems on transfinite ordinals and cardinal arithmetic. Can you quiz me? Generate problems from scratch — I don't have a worksheet.",
+      "expected_output": "Recognizes advanced topic, searches the web, creates student profile, generates graduate-level problems with LaTeX.",
+      "files": [],
+      "expectations": [
+        "Uses LaTeX notation (dollar signs) for mathematical expressions",
+        "Searches the web for reference material on transfinite ordinals or cardinal arithmetic",
+        "Creates or initializes a student profile",
+        "Problems are genuinely graduate-level, not introductory",
+        "Problems specifically involve transfinite ordinals and/or cardinal arithmetic",
+        "Presents problems one at a time rather than all at once"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "I want to practice factoring quadratic expressions. No worksheet, just make some up. After you give me the first problem, I'll answer with: x=3. Then I want a hint. Then another hint. Then the full explanation. Play out this full interaction.",
+      "expected_output": "Generates a factoring problem, verifies the answer before evaluating, provides three distinct progressive hint levels.",
+      "files": [],
+      "expectations": [
+        "Uses LaTeX notation (dollar signs) for mathematical expressions",
+        "Creates or initializes a student profile",
+        "Verifies the correct answer independently before evaluating the student's response",
+        "Correctly evaluates whether x=3 is right or wrong for the specific problem given",
+        "Provides three distinct hint levels that escalate in specificity",
+        "Level 1 hint is a conceptual nudge that does not give away the answer",
+        "Level 3 hint is a complete step-by-step walkthrough",
+        "Offers choices after incorrect answer (try again, hint, or explanation)"
+      ]
+    }
+  ]
+}
